@@ -16,6 +16,7 @@ import androidx.core.view.WindowInsetsCompat;
 public class MainActivity extends AppCompatActivity {
 
     private Button lir;
+    private int Count;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -25,10 +26,14 @@ public class MainActivity extends AppCompatActivity {
         lir = findViewById(R.id.lir);
 
 
+
+
+
     }
 
     public void clickme(View view) {
-        lir.setText("Oh, yea, i've been clicked!");
+        Count++;
+        lir.setText(""+Count);
 
     }
 }
