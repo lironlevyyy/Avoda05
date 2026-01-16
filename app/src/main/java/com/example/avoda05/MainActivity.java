@@ -37,7 +37,7 @@ public class MainActivity extends AppCompatActivity {
             lir.setText("Enough to click. Go to new start!");
             Count = 0;
         } else {
-                lir.setText(""+Count);
+                lir.setText("This is a click number"+Count);
             }
         }
 
