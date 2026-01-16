@@ -33,7 +33,12 @@ public class MainActivity extends AppCompatActivity {
 
     public void clickme(View view) {
         Count++;
-        lir.setText(""+Count);
+        if (Count==7) {
+            lir.setText("Enough to click. Go to new start!");
+            Count = 0;
+        } else {
+                lir.setText(""+Count);
+            }
+        }
 
     }
-}
