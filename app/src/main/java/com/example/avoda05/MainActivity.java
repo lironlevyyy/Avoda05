@@ -32,12 +32,11 @@ public class MainActivity extends AppCompatActivity {
     }
 
     public void clickme(View view) {
-        Count++;
-        if (Count==7) {
-            lir.setText("Enough to click. Go to new start!");
-            Count = 0;
-        } else {
-                lir.setText("This is a click number"+Count);
+        Count++;{
+        } if (Count%7==0) {
+            lir.setText("Boom!");
+        } else{
+            lir.setText("This is a click number:"+Count);
             }
         }
 
